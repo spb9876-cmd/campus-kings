@@ -1,12 +1,14 @@
 # Season Eight — running notes (started 2026-11-24; Week 1 advanced Nov 23)
 
 ## Roster
-- Official (Pat, 2026-11-24): Teeric USC -> Georgia. Jason's Georgia tenure
+- Official (Pat, 2026-11-24): Teeric USC -> Georgia.
+- Official (Pat, 2026-11-29): Thrash South Carolina -> Alabama; Quan's Alabama
+  tenure closed at S8W0. South Carolina open. Jason's Georgia tenure
   closed at S8W0 (no new team given). USC open.
 - NOT yet applied, awaiting Pat: Curt posted Georgia and Nebraska open, Penn
   State maybe (11/16) and "Alabama open" (11/23). Quan (forevaq_, 11/18) and
   Zoe (zoeshow7, 11/13) left the Discord. Roy/Nebraska, States/PSU,
-  Quan/Alabama, Zoe/FSU unconfirmed.
+  Zoe/FSU unconfirmed; Quan has no team after S7.
 - LT "used the bot to clean house a lil" (inactive purge, 11/24).
 
 ## Week 1 (Sheet)

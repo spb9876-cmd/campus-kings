@@ -28,7 +28,13 @@ def current_team(league, coach_id, season):
         if t["coach"] != coach_id:
             continue
         start = stamp(t["from"])[0]
-        end = stamp(t["to"])[0] if t.get("to") else 99
+        end = 99
+        if t.get("to"):
+            # 'to' is exclusive: a tenure that ends at S8W0 never coached a
+            # Season Eight game, so its last season is Seven. Without this, a
+            # coach who left a job with no new one still showed the old team.
+            end_s, end_w = stamp(t["to"])
+            end = end_s - 1 if end_w == 0 else end_s
         if start <= season <= end:
             if best is None or stamp(t["from"]) > stamp(best["from"]):
                 best = t
