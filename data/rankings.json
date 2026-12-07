@@ -2,6 +2,111 @@
   "_note": "CK Power Rankings editions, newest first. rank = position in board. coach = id from league.json. build.py renders rankings.html from this: the current board with movement vs the previous edition, every coach's trajectory, and each past edition. Add a new edition at the TOP when a rankings article ships; 'article' is the data/articles filename so the page can link the write-up.",
   "editions": [
     {
+      "id": "s8-fifty-six",
+      "title": "The Fifty-Six Edition",
+      "season": 8,
+      "date": "2026-12-07",
+      "label": "Season Eight, first board — after Week 11",
+      "article": "ck-rankings-fifty-six.md",
+      "board": [
+        {
+          "coach": "stew",
+          "team": "Oklahoma",
+          "note": "3-1; 56 allowed to Dre, then 55 on Lute and 27-7 over the champ"
+        },
+        {
+          "coach": "curt",
+          "team": "Ohio State",
+          "note": "3-0; all played: KJ, Jordan, Bowzer; the founder hasn't lost"
+        },
+        {
+          "coach": "pat",
+          "team": "Ole Miss",
+          "note": "4-1; 70 on Georgia, 28-0 on Purp; lost 27-7 to the king"
+        },
+        {
+          "coach": "lute",
+          "team": "Texas",
+          "note": "4-1; 52-49 over Cobo, 34-13 over Teeric; only loss is the king"
+        },
+        {
+          "coach": "purp",
+          "team": "LSU",
+          "note": "3-1; beat Dre, 64 on Alabama; shut out by Pat"
+        },
+        {
+          "coach": "dre",
+          "team": "Michigan",
+          "note": "3-2; 56-23 over the king, but 42-7 to Georgia and lost to Purp"
+        },
+        {
+          "coach": "kj",
+          "team": "TCU",
+          "note": "3-1; three straight incl. 65-52 over Work; lost to Curt"
+        },
+        {
+          "coach": "cobo",
+          "team": "Washington",
+          "note": "2-1; 49 on Silingi, lost 52-49 to Lute"
+        },
+        {
+          "coach": "teeric",
+          "team": "Georgia",
+          "note": "3-3; 42-7 over Dre, 70-7 to Pat; two forfeit wins"
+        },
+        {
+          "coach": "work",
+          "team": "Tennessee",
+          "note": "2-3; the OT GOTW in Tempe, then 0-3 incl. two forfeits"
+        },
+        {
+          "coach": "tbo",
+          "team": "Arizona State",
+          "note": "2-2; beat Silingi, lost to Work in OT and KJ by four"
+        },
+        {
+          "coach": "bawce",
+          "team": "Texas A&M",
+          "note": "1-0; 18-14 over Jordan; hasn't played since Week 4"
+        },
+        {
+          "coach": "thrash",
+          "team": "Alabama",
+          "note": "1-1; a forfeit win over Georgia, 64 allowed to Purp"
+        },
+        {
+          "coach": "lux",
+          "team": "Clemson",
+          "note": "1-1; two forfeits, one each way; no played game"
+        },
+        {
+          "coach": "bowzer",
+          "team": "Oregon",
+          "note": "1-4; last year's runner-up; one forfeit win, two forfeit losses"
+        },
+        {
+          "coach": "lt",
+          "team": "Notre Dame",
+          "note": "0-0; no league game through Week 11"
+        },
+        {
+          "coach": "jarvis",
+          "team": "Miami",
+          "note": "0-4; last year's ACC champ; three forfeit losses"
+        },
+        {
+          "coach": "jordan",
+          "team": "Florida",
+          "note": "1-6; 'Done for the season'"
+        },
+        {
+          "coach": "silingi",
+          "team": "Texas Tech",
+          "note": "0-4; Lute, Cobo, TBO, and a forfeit to Oregon"
+        }
+      ]
+    },
+    {
       "id": "s7-autzen",
       "title": "The Autzen Edition",
       "season": 7,

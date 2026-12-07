@@ -1,6 +1,36 @@
 {
   "content": [
     {
+      "title": "Weeks 1-11: Fifty-Six",
+      "kind": "Recap",
+      "season": 8,
+      "date": "2026-12-07",
+      "file": "campus_kings_s8_w11_recap.png",
+      "blurb": "Dre hangs 56 on the three-time champion, the most Oklahoma has ever allowed. The king hasn't lost since, the founder hasn't lost at all, Pat puts 70 on Georgia and shuts out LSU, KJ and Work combine for 117, and last year's runner-up is 1-4.",
+      "article": "s8-weeks1-11-recap.md",
+      "gallery": [
+        {
+          "file": "campus_kings_s8_w11_recap.png",
+          "caption": "Season Eight, Weeks 1-11 — Fifty-Six"
+        }
+      ]
+    },
+    {
+      "title": "CK Power Rankings: The Fifty-Six Edition",
+      "kind": "CK Rankings",
+      "season": 8,
+      "date": "2026-12-07",
+      "file": "campus_kings_ck_rankings_fifty_six.png",
+      "blurb": "First board of Season Eight, 19 chairs: Stew holds one through the 56, Curt second unbeaten, Pat up five to third, Lute up eleven, and Bowzer down eleven to fifteenth.",
+      "article": "ck-rankings-fifty-six.md",
+      "gallery": [
+        {
+          "file": "campus_kings_ck_rankings_fifty_six.png",
+          "caption": "19 chairs — the Fifty-Six Edition"
+        }
+      ]
+    },
+    {
       "title": "Season Eight: Thirteen Seasons Left",
       "kind": "Season Preview",
       "season": 8,

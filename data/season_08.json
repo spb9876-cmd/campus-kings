@@ -47,7 +47,318 @@
         42,
         7
       ]
+    },
+    {
+      "week": 2,
+      "winner": "Ohio State",
+      "loser": "Florida",
+      "score": [
+        20,
+        17
+      ]
+    },
+    {
+      "week": 2,
+      "winner": "Tennessee",
+      "loser": "Arizona State",
+      "score": [
+        32,
+        31
+      ],
+      "gotw": true
+    },
+    {
+      "week": 2,
+      "winner": "TCU",
+      "loser": "Miami",
+      "score": [
+        41,
+        38
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 2,
+      "winner": "Oregon",
+      "loser": "Texas Tech",
+      "score": [
+        38,
+        14
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 3,
+      "winner": "Michigan",
+      "loser": "Oklahoma",
+      "score": [
+        56,
+        23
+      ]
+    },
+    {
+      "week": 3,
+      "winner": "TCU",
+      "loser": "Tennessee",
+      "score": [
+        65,
+        52
+      ]
+    },
+    {
+      "week": 3,
+      "winner": "Florida",
+      "loser": "Clemson",
+      "score": [
+        36,
+        34
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 3,
+      "winner": "Ole Miss",
+      "loser": "Miami",
+      "score": [
+        38,
+        27
+      ]
+    },
+    {
+      "week": 4,
+      "winner": "Texas A&M",
+      "loser": "Florida",
+      "score": [
+        18,
+        14
+      ]
+    },
+    {
+      "week": 4,
+      "winner": "LSU",
+      "loser": "Michigan",
+      "score": [
+        35,
+        21
+      ]
+    },
+    {
+      "week": 4,
+      "winner": "Washington",
+      "loser": "Texas Tech",
+      "score": [
+        49,
+        24
+      ]
+    },
+    {
+      "week": 5,
+      "winner": "Ole Miss",
+      "loser": "Georgia",
+      "score": [
+        70,
+        7
+      ]
+    },
+    {
+      "week": 5,
+      "winner": "Texas",
+      "loser": "Washington",
+      "score": [
+        52,
+        49
+      ]
+    },
+    {
+      "week": 6,
+      "winner": "Oklahoma",
+      "loser": "Texas",
+      "score": [
+        55,
+        31
+      ]
+    },
+    {
+      "week": 6,
+      "winner": "Alabama",
+      "loser": "Georgia",
+      "score": [
+        38,
+        28
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 6,
+      "winner": "Michigan",
+      "loser": "Penn State",
+      "score": [
+        38,
+        24
+      ]
+    },
+    {
+      "week": 7,
+      "winner": "Ohio State",
+      "loser": "Oregon",
+      "score": [
+        27,
+        7
+      ]
+    },
+    {
+      "week": 7,
+      "winner": "Ole Miss",
+      "loser": "Florida",
+      "score": [
+        24,
+        23
+      ]
+    },
+    {
+      "week": 7,
+      "winner": "Georgia",
+      "loser": "Tennessee",
+      "score": [
+        44,
+        7
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 7,
+      "winner": "Arizona State",
+      "loser": "Texas Tech",
+      "score": [
+        24,
+        21
+      ]
+    },
+    {
+      "week": 8,
+      "winner": "TCU",
+      "loser": "Arizona State",
+      "score": [
+        35,
+        31
+      ]
+    },
+    {
+      "week": 8,
+      "winner": "Texas",
+      "loser": "Florida",
+      "score": [
+        34,
+        21
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 8,
+      "winner": "Michigan",
+      "loser": "Oregon",
+      "score": [
+        35,
+        6
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 8,
+      "winner": "LSU",
+      "loser": "Alabama",
+      "score": [
+        64,
+        21
+      ]
+    },
+    {
+      "week": 8,
+      "winner": "Washington",
+      "loser": "Nebraska",
+      "score": [
+        31,
+        29
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 9,
+      "winner": "Clemson",
+      "loser": "Miami",
+      "score": [
+        38,
+        21
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 9,
+      "winner": "LSU",
+      "loser": "Florida",
+      "score": [
+        42,
+        21
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 10,
+      "winner": "Ole Miss",
+      "loser": "LSU",
+      "score": [
+        28,
+        0
+      ]
+    },
+    {
+      "week": 10,
+      "winner": "Georgia",
+      "loser": "Florida",
+      "score": [
+        45,
+        34
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 10,
+      "winner": "Penn State",
+      "loser": "Oregon",
+      "score": [
+        28,
+        23
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 10,
+      "winner": "Oklahoma",
+      "loser": "Tennessee",
+      "score": [
+        35,
+        24
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 11,
+      "winner": "Texas",
+      "loser": "Georgia",
+      "score": [
+        34,
+        13
+      ]
+    },
+    {
+      "week": 11,
+      "winner": "Oklahoma",
+      "loser": "Ole Miss",
+      "score": [
+        27,
+        7
+      ]
     }
   ],
-  "current_week": 1
+  "current_week": 11
 }
