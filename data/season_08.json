@@ -358,7 +358,208 @@
         27,
         7
       ]
+    },
+    {
+      "week": 12,
+      "winner": "Oklahoma",
+      "loser": "Alabama",
+      "score": [
+        51,
+        7
+      ]
+    },
+    {
+      "week": 12,
+      "winner": "Washington",
+      "loser": "Penn State",
+      "score": [
+        27,
+        26
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 12,
+      "winner": "Tennessee",
+      "loser": "Florida",
+      "score": [
+        37,
+        33
+      ],
+      "note": "FW"
+    },
+    {
+      "week": 13,
+      "winner": "Texas A&M",
+      "loser": "Texas",
+      "score": [
+        45,
+        21
+      ]
+    },
+    {
+      "week": 13,
+      "winner": "Oklahoma",
+      "loser": "LSU",
+      "score": [
+        50,
+        34
+      ]
+    },
+    {
+      "week": 13,
+      "winner": "Michigan",
+      "loser": "Ohio State",
+      "score": [
+        42,
+        35
+      ]
+    },
+    {
+      "week": 13,
+      "winner": "Washington",
+      "loser": "Oregon",
+      "score": [
+        24,
+        16
+      ],
+      "note": "FW"
     }
   ],
-  "current_week": 11
+  "current_week": 13,
+  "conference_championships": [
+    {
+      "conference": "SEC",
+      "winner": "Oklahoma",
+      "loser": "Ole Miss",
+      "score": [
+        41,
+        31
+      ]
+    },
+    {
+      "conference": "B1G",
+      "winner": "Michigan",
+      "loser": "Washington",
+      "score": [
+        63,
+        35
+      ]
+    },
+    {
+      "conference": "ACC",
+      "winner": "Miami",
+      "loser": "Clemson",
+      "score": [
+        38,
+        24
+      ],
+      "note": "FW"
+    },
+    {
+      "conference": "BIG12",
+      "winner": "Arizona State",
+      "loser": "TCU",
+      "score": [
+        41,
+        38
+      ],
+      "note": "FW"
+    }
+  ],
+  "playoffs": [
+    {
+      "round": "R1",
+      "winner": "Miami",
+      "loser": "Arizona State",
+      "score": [
+        62,
+        6
+      ]
+    },
+    {
+      "round": "R1",
+      "winner": "TCU",
+      "loser": "Clemson",
+      "score": [
+        38,
+        34
+      ],
+      "note": "FW"
+    },
+    {
+      "round": "R1",
+      "winner": "Ole Miss",
+      "loser": "Boise State",
+      "score": [
+        27,
+        17
+      ],
+      "note": "FW"
+    },
+    {
+      "round": "R1",
+      "winner": "Ohio State",
+      "loser": "Notre Dame",
+      "score": [
+        40,
+        14
+      ],
+      "note": "FW"
+    },
+    {
+      "round": "QF",
+      "winner": "Washington",
+      "loser": "Miami",
+      "score": [
+        35,
+        14
+      ]
+    },
+    {
+      "round": "QF",
+      "winner": "Oklahoma",
+      "loser": "TCU",
+      "score": [
+        58,
+        41
+      ]
+    },
+    {
+      "round": "QF",
+      "winner": "Michigan",
+      "loser": "Ole Miss",
+      "score": [
+        38,
+        27
+      ]
+    },
+    {
+      "round": "QF",
+      "winner": "Ohio State",
+      "loser": "Texas A&M",
+      "score": [
+        53,
+        0
+      ]
+    },
+    {
+      "round": "SF",
+      "winner": "Michigan",
+      "loser": "Ohio State",
+      "score": [
+        42,
+        35
+      ]
+    },
+    {
+      "round": "SF",
+      "winner": "Oklahoma",
+      "loser": "Washington",
+      "score": [
+        33,
+        27
+      ]
+    }
+  ]
 }

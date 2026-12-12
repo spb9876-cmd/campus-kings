@@ -1,6 +1,25 @@
 {
   "content": [
     {
+      "title": "Round Three: The Commissioner Already Printed the Shirt",
+      "kind": "Recap",
+      "season": 8,
+      "date": "2026-12-11",
+      "file": "campus_kings_s8_r3_recap.png",
+      "blurb": "Stew takes the SEC from Pat, Dre drops 63 for the Big Ten, two conference titles go by forfeit, and the bracket narrows to Oklahoma and Michigan. That's the king against the only coach who beat him this season, and the commissioner already posted the champion graphic.",
+      "article": "s8-playoffs-r3-recap.md",
+      "gallery": [
+        {
+          "file": "campus_kings_s8_r3_recap.png",
+          "caption": "Season Eight: conference titles through the semifinals"
+        },
+        {
+          "file": "campus_kings_s8_bracket.jpg",
+          "caption": "The Season Eight bracket through the semifinals, from the in-game screen"
+        }
+      ]
+    },
+    {
       "title": "Weeks 1-11: Fifty-Six",
       "kind": "Recap",
       "season": 8,
