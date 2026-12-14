@@ -20,7 +20,10 @@ SEC Oklahoma 41-31 Ole Miss; B1G Michigan 63-35 Washington; BIG12 Arizona State
   35-14 Miami (played); Ohio State 53-0 Texas A&M (played, "OG vs Bawce").
 - SF: Michigan 42-35 Ohio State (played, "Dre vs OG Live") — SAME SCORE as the
   W13 Game; flagged to Pat to confirm both rows. Oklahoma 33-27 Washington.
-- NC: pending.
+- **NC (Houston, Reliant): Michigan 59, Oklahoma 52.** Played ("Buddy Bowl Live ...
+  aka National Championship"; Stew "Gg", Dre "Ggs man lol"). Dre's first ring;
+  Stew's first title-game loss (5-1 in NCs). 111 combined = most in any NC (old
+  record 70, S1); 52 = most by an NC loser. Stew vs Dre all-time now 3-3.
 
 ## Notes
 - Curt posted a pre-made "Season 50 Champion with Oklahoma" graphic before the
@@ -31,3 +34,12 @@ SEC Oklahoma 41-31 Ole Miss; B1G Michigan 63-35 Washington; BIG12 Arizona State
 - Discord "Cobyd." = Dre. "simptoms"/"Simp" = Jarvis.
 - Lute (4-2) left out: "the committee is rigged like a bitch".
 - Boise State added to INDEPENDENT in league.json (CPU playoff team).
+
+## FINAL — Season Eight complete (Sheet, 2026-12-13)
+- Champion: **Dre (Michigan)**. Runner-up: Stew (Oklahoma).
+- Belt after S8: **Stew 5 (S1, S2, S5, S6, S7), Pat 2 (S3, S4), Dre 1 (S8)**, 8 of 20.
+- Playoff Points all-time: Stew 121, Pat 51, Dre 51 (Pat ahead on titles
+  tiebreaker), Bowzer 46, LT 40, Purp 29, KJ 25, Tayne 23, States 20, Curt 15,
+  TBO 13, Lute 8.
+- S8 points: Dre 20, Stew 12, Curt 6, Cobo 6, Jarvis 4, TBO 3, Pat 3, KJ 3.
+- Curt posted "Dre Season 50 Champion" graphic after his pre-made Stew one.

@@ -1,6 +1,6 @@
 {
   "season": 8,
-  "status": "in_progress",
+  "status": "complete",
   "results": [
     {
       "week": 1,
@@ -559,6 +559,15 @@
       "score": [
         33,
         27
+      ]
+    },
+    {
+      "round": "NC",
+      "winner": "Michigan",
+      "loser": "Oklahoma",
+      "score": [
+        59,
+        52
       ]
     }
   ]

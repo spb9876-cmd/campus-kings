@@ -1,6 +1,21 @@
 {
   "content": [
     {
+      "title": "The Vault Opens in Houston: Michigan 59, Oklahoma 52",
+      "kind": "Recap",
+      "season": 8,
+      "date": "2026-12-13",
+      "file": "campus_kings_s8_natty_recap.png",
+      "blurb": "A day after the commissioner posted Stew's champion graphic, Dre beats the king 59-52 in the highest-scoring title game in league history. It's his first ring, it ends a run of three straight titles, and the belt race now has a third name.",
+      "article": "s8-natty-recap.md",
+      "gallery": [
+        {
+          "file": "campus_kings_s8_natty_recap.png",
+          "caption": "Season Eight champion: Dre, Michigan"
+        }
+      ]
+    },
+    {
       "title": "Round Three: The Commissioner Already Printed the Shirt",
       "kind": "Recap",
       "season": 8,
